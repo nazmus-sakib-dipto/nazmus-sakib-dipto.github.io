@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nazmus Sakib — Software Developer, Dhaka</title>
+  <meta name="description" content="Nazmus Sakib is a junior software developer in Dhaka working with C#, ASP.NET Core and SQL Server.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="mark" href="#main" aria-label="Back to top">NS</a>
+    <nav aria-label="Sections">
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="print-btn" type="button" id="printBtn">Save as PDF</button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <figure class="portrait">
+        <img src="photo.jpg" width="472" height="591" alt="Portrait of Nazmus Sakib">
+      </figure>
+      <div class="hero-text">
+      <p class="status"><span class="dot" aria-hidden="true"></span>Open to developer and IT roles in Dhaka</p>
+      <h1>Nazmus Sakib</h1>
+      <p class="role">Junior Software Developer · C# / ASP.NET Core / SQL Server</p>
+      <p class="lede">
+        I build web applications with ASP.NET Core and SQL Server, and I care about the parts users never see:
+        validation that catches bad data, and saves that never leave a database half-written.
+        Before code, I spent six months on the phones in telesales, so I know how to listen to what people actually need.
+      </p>
+      <ul class="quick" aria-label="Contact links">
+        <li><a href="mailto:dipto.here@gmail.com">dipto.here@gmail.com</a></li>
+        <li><a href="https://github.com/nazmus-sakib-dipto">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/nazmus-sakib-dipto">LinkedIn</a></li>
+        <li>Kawran Bazar, Dhaka</li>
+      </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="work" class="block">
+      <h2>Projects</h2>
+
+      <article class="project feature">
+        <div class="project-head">
+          <h3>Smart Hostel Management &amp; Room Allocation System</h3>
+          <span class="tag">Built at work</span>
+        </div>
+        <p class="stack">ASP.NET Core MVC · Entity Framework Core · SQL Server · Role-based access</p>
+        <p>
+          A system for universities to manage hostels, academic sessions and departments, and to allocate rooms to students.
+        </p>
+        <ul>
+          <li>Built the university setup workflow that creates departments, sessions and hostels in one atomic save, using an EF Core execution strategy with a Serializable transaction.</li>
+          <li>Blocks setup when existing records are invalid instead of silently editing or deleting them, so admins never lose data.</li>
+          <li>Validates every input: contact number formats, session years (2000–2100, end after start), department code rules, and up to 100 rows per submission.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>GADGET/ — online gadget store</h3>
+          <a class="repo" href="https://github.com/nazmus-sakib-dipto/gadget-landing-page">View code</a>
+        </div>
+        <p class="stack">HTML · CSS · JavaScript · planned ASP.NET Core Web API</p>
+        <p>
+          A storefront for earbuds, smartwatches, chargers and mobile accessories, priced in taka for customers in Bangladesh.
+          Includes a checkout flow for bKash and Cash on Delivery. The backend API with SQL Server is the next step.
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Employee &amp; HR Management System</h3>
+          <span class="tag">In progress</span>
+        </div>
+        <p class="stack">C# · ASP.NET Core · EF Core · SQL Server · REST API · Kendo UI</p>
+        <p>
+          A production-style HR system with authentication, roles, employee records and a REST API. I'm building it to practise the full stack used in Bangladeshi software companies.
+        </p>
+      </article>
+    </section>
+
+    <!-- EXPERIENCE (a real sequence, so it's shown as a timeline) -->
+    <section id="experience" class="block">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">Jun 2026 — Present</p>
+          <h3>Junior Software Developer</h3>
+          <p class="org">Techno Developers Thrill, Kawran Bazar, Dhaka</p>
+          <p>Promoted from intern after six months. I build and maintain features in ASP.NET Core applications backed by SQL Server.</p>
+        </li>
+        <li>
+          <p class="when">Dec 2025 — May 2026</p>
+          <h3>Software Developer Intern</h3>
+          <p class="org">Techno Developers Thrill, Kawran Bazar, Dhaka</p>
+          <p>Learned the company's .NET stack on live projects, working with senior developers on bug fixes and new features.</p>
+        </li>
+        <li>
+          <p class="when">Jun 2025 — Nov 2025</p>
+          <h3>Telesales Representative</h3>
+          <p class="org">Call Point Business Solutions</p>
+          <p>Handled customer calls daily: explained products clearly, dealt with objections, and worked to targets.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="block">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Backend</dt><dd>C#, .NET, ASP.NET Core MVC, Entity Framework Core, REST APIs</dd></div>
+        <div><dt>Data</dt><dd>SQL Server, schema design, transactions, data validation</dd></div>
+        <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript, jQuery, Razor views</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, Visual Studio</dd></div>
+        <div><dt>People</dt><dd>Customer communication, explaining technical things simply, working to deadlines</dd></div>
+      </dl>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="block">
+      <h2>Education</h2>
+      <p class="edu"><strong>BSc in Computer Science &amp; Engineering</strong></p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="block contact">
+      <h2>Let's talk</h2>
+      <p>I'm looking for my next role as a developer or in an IT team. The fastest way to reach me is email.</p>
+      <a class="cta" href="mailto:dipto.here@gmail.com">Email me</a>
+      <p class="small"><a href="https://www.linkedin.com/in/nazmus-sakib-dipto">Or message me on LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Nazmus Sakib. Built by hand with HTML and CSS, hosted on GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
